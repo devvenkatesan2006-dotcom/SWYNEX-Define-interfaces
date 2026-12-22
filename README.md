@@ -1,2 +1,2 @@
 # SWYNEX-Define-interfaces
-interface
+sample_id, timestamp, sensor, value, threshold, status
